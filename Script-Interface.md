@@ -24,7 +24,7 @@ func void zMul_Next(var C_NPC slf)  {};
 **Parameters**  
 - `#!dae var C_NPC slf` - Next talking NPC
 ---
-### `zMul_Wait`
+### `zMul_Finish`
 Finishes the Multilogue
 ```cpp
 func void zMul_Finish() {};
