@@ -1,0 +1,3 @@
+- [Home](https://github.com/Silver-Ore-Team/zMultilogue/wiki)
+   - [Getting Started](https://github.com/Silver-Ore-Team/zMultilogue/wiki/Getting-Started)
+   - [Script Interface](https://github.com/Silver-Ore-Team/zMultilogue/wiki/Script-Interface)
