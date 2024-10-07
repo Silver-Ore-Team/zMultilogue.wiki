@@ -22,7 +22,7 @@ Changes talking NPC
 func void zMul_Next(var C_NPC slf)  {};
 ```
 **Parameters**  
-- `#!dae var C_NPC slf` - Next talking NPC
+- `var C_NPC slf` - Next talking NPC
 ---
 ### `zMul_Finish`
 Finishes the Multilogue
@@ -36,7 +36,7 @@ Makes invited NPC's wait for `slf` and each other
 func void zMul_Wait(var C_NPC slf)  {};
 ```
 **Parameters**  
-- `#!dae var C_NPC slf` - NPC to wait for
+- `var C_NPC slf` - NPC to wait for
 
 ## Example
 The following example demonstrates how to create a simple multilogue with two NPCs.
