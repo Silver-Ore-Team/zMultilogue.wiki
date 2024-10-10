@@ -43,7 +43,7 @@ The following example demonstrates how to create a simple multilogue with two NP
 ```cpp
 instance DIA_TEST_ZMUL(C_INFO)
 {
-	npc         = NONE_100_Xardas;
+	npc         = PC_Thief_NW;
 	nr          = 0;
 	condition   = DIA_TEST_ZMUL_Condition;
 	information = DIA_TEST_ZMUL_Info;
@@ -60,7 +60,7 @@ FUNC VOID DIA_TEST_ZMUL_Info()
 {
 	var C_NPC diego; diego = Hlp_GetNpc(PC_Thief_NW);
 	var C_NPC xardas; xardas = Hlp_GetNpc(NONE_100_Xardas);
-	zMul_Invite(diego);
+	zMul_Invite(xardas);
 	zMul_Start();
 	AI_Output(other, self, "DIA_TEST_ZMUL_15_00"); //I found your gold!
 	zMul_Next(diego);
