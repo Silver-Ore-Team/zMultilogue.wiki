@@ -39,4 +39,4 @@ func void ZS_MULTILOGUE_END() {
 ```
 The best way to do it is to create a new file, for example `ZS_MULTILOGUE.d` and place it among other routines. 
 
-**MAKE SURE THAT GOTHIC WILL PARSE THE FILE.**
+**MAKE SURE THAT GOTHIC PARSES THIS FILE.**
