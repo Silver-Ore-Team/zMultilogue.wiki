@@ -18,7 +18,7 @@ func void zMul_Start() {};
 ---
 ### `zMul_Next`
 Changes talking NPC
-```dae
+```cpp
 func void zMul_Next(var C_NPC slf)  {};
 ```
 **Parameters**  
