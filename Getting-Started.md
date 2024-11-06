@@ -10,7 +10,7 @@ You have to have [Union](https://drive.google.com/file/d/1AkU5qvxIx7zc3kdpGAwlgA
 ### Mod
 1. Download the `zMultilogue-<version>.vdf` form [latest release](https://github.com/Silver-Ore-Team/zMultilogue/releases/latest).
 2. Rename the file to `zMultilogue.mod`, place it inside `<GOTHIC_ROOT>/Data/ModVDF`.
-3. In `YourMod.ini` add the filr into `[FILES].VDF` key:
+3. In `YourMod.ini` add the file into `[FILES].VDF` key:
 
 ```ini
 [FILES]
