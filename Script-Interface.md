@@ -29,6 +29,8 @@ Finishes the Multilogue
 ```cpp
 func void zMul_Finish() {};
 ```
+> [!WARNING]
+> When adding choices to dialogue `zMul_Finish` have to be called before `Info_AddChoice`
 ---
 ### `zMul_Wait`
 Makes invited NPC's wait for `slf` and each other
