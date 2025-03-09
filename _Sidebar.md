@@ -1,5 +1,5 @@
 - [Home](https://github.com/Silver-Ore-Team/zMultilogue/wiki)
    - [Getting Started](https://github.com/Silver-Ore-Team/zMultilogue/wiki/Getting-Started)
    - [Script Interface](https://github.com/Silver-Ore-Team/zMultilogue/wiki/Script-Interface)
-   - [Camera](https://github.com/Silver-Ore-Team/zMultilogue/wiki/Camera)
+   - [Camera System](https://github.com/Silver-Ore-Team/zMultilogue/wiki/Camera-System)
    - [Options](https://github.com/Silver-Ore-Team/zMultilogue/wiki/Options)
