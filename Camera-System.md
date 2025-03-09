@@ -18,7 +18,7 @@ func void zMulCam_SetMode(var int mode) {};
 ```
 **Parameters**  
 - `var int mode` - camera mode (`0` = default, `1` = advanced, `2` = full)
-
+---
 ### `zMulCam_SetNpcs`
 Sets the target and source NPC's for the camera
 ```cpp
@@ -27,7 +27,7 @@ func void zMulCam_SetNpcs(var C_NPC source, var C_NPC target) {};
 **Parameters**  
 - `var C_NPC source` - source NPC
 - `var C_NPC target` - target NPC
-
+---
 ### `zMulCam_SetTargetNpc`
 Sets the target NPC for the camera
 ```cpp
@@ -35,7 +35,7 @@ func void zMulCam_SetTargetNpc(var C_NPC npc) {};
 ```
 **Parameters**  
 - `var C_NPC npc` - target NPC
-
+---
 ### `zMulCam_SetSourceNpc`
 Sets the source NPC for the camera
 ```cpp
@@ -43,7 +43,7 @@ func void zMulCam_SetSourceNpc(var C_NPC npc) {};
 ```
 **Parameters**  
 - `var C_NPC npc` - source NPC
-
+---
 ### `zMulCam_SetTargetVob`
 Sets the target Vob for the camera
 ```cpp
@@ -51,7 +51,7 @@ func void zMulCam_SetTargetVob(var string vobName) {};
 ```
 **Parameters**  
 - `var string vobName` - name of the target Vob
-
+---
 ### `zMulCam_SetSourceVob`
 Sets the source Vob for the camera
 ```cpp
@@ -59,7 +59,7 @@ func void zMulCam_SetSourceVob(var string vobName) {};
 ```
 **Parameters**  
 - `var string vobName` - name of the source Vob
-
+---
 ### `zMulCam_Event`
 Executes the camera event (only in FULL mode)
 ```cpp
