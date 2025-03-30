@@ -11,6 +11,9 @@ func void zMul_Invite(var C_NPC slf)  {};
 - `var C_NPC slf` - Npc to invite
 ---
 ### `zMul_Start`
+> [!WARNING]
+> `zMul_Start` must be placed at the beginning of the function starting the dialogue segment or choice.
+
 Starts the Multilogue
 ```cpp
 func void zMul_Start() {};
