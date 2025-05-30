@@ -7,7 +7,7 @@ Dialog camera operates based on `Source` and `Target` vobs. `Source` is the obje
 ## Camera modes
 1. Default - Default dialog camera
 2. Advanced - `Source` and `Target` are controlled by the user, camera events are automatic
-3. Full - Source, `Target` and camera events are controlled by the user
+3. Full - `Source`, `Target` and camera events are controlled by the user
 
 ## Functions
 
