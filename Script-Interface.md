@@ -42,6 +42,15 @@ func void zMul_Wait(var C_NPC slf)  {};
 ```
 **Parameters**  
 - `var C_NPC slf` - NPC to wait for
+---
+### `zMul_AutoTurn`
+Enables/disables auto-turning of the NPCs   
+`talker`->`hero` and `hero`->`talker`
+```cpp
+func void zMul_AutoTurn(var int autoTurn) {};
+```
+**Parameters**  
+- `var C_NPC slf` - `1` = enabled, `0` = disabled
 
 ## Example
 The following example demonstrates how to create a simple multilogue with two NPCs.
