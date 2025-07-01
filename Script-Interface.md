@@ -11,13 +11,12 @@ func void zMul_Invite(var C_NPC slf)  {};
 - `var C_NPC slf` - Npc to invite
 ---
 ### `zMul_Start`
-> [!WARNING]
-> `zMul_Start` must be placed at the beginning of the function starting the dialogue segment or choice.
-
 Starts the Multilogue
 ```cpp
 func void zMul_Start() {};
 ```
+> [!WARNING]
+> `zMul_Start` must be placed at the beginning of the function starting the dialogue segment or choice.
 ---
 ### `zMul_Next`
 Changes talking NPC
@@ -42,6 +41,15 @@ func void zMul_Wait(var C_NPC slf)  {};
 ```
 **Parameters**  
 - `var C_NPC slf` - NPC to wait for
+---
+### `zMul_Continue`
+Continues the Multilogue to the next dialog choice
+Call it instead of `zMul_Finish` if you want to continue the dialog
+```cpp
+func void zMul_Continue() {};
+```
+> [!WARNING]
+> Must be called before `Info_AddChoice`
 ---
 ### `zMul_AutoTurn`
 Enables/disables auto-turning of the NPCs   
