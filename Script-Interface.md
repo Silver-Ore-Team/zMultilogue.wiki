@@ -43,7 +43,7 @@ func void zMul_Wait(var C_NPC slf)  {};
 - `var C_NPC slf` - NPC to wait for
 ---
 ### `zMul_Continue`
-Continues the Multilogue to the next dialog choice
+Continues the Multilogue to the next dialog choice   
 Call it instead of `zMul_Finish` if you want to continue the dialog
 ```cpp
 func void zMul_Continue() {};
