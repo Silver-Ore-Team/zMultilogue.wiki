@@ -21,7 +21,11 @@ VDF=YourMod.mod  zMultilogue.mod
 ```
 
 ## Setup
-To make the plugin work you have to add the `ZS_MULTILOGUE` routine to your scripts.
+> [!IMPORTANT]
+> Since [v0.1.9](https://github.com/Silver-Ore-Team/zMultilogue/releases/tag/v0.1.9) there is no need to include `ZS_MULTILOGUE` routine. It is now done automatically with zParserExtender
+
+
+~~To make the plugin work you have to add the `ZS_MULTILOGUE` routine to your scripts.~~
 ```cpp
 func void ZS_MULTILOGUE() {
 };
@@ -37,6 +41,6 @@ func int ZS_MULTILOGUE_LOOP() {
 func void ZS_MULTILOGUE_END() {
 };
 ```
-The best way to do it is to create a new file, for example `ZS_MULTILOGUE.d` and place it among other routines. 
+~~The best way to do it is to create a new file, for example `ZS_MULTILOGUE.d` and place it among other routines.~~
 
-**MAKE SURE THAT THIS FILE IS INCLUDED IN `GOTHIC.SRC`**
+~~**MAKE SURE THAT THIS FILE IS INCLUDED IN `GOTHIC.SRC`**~~
