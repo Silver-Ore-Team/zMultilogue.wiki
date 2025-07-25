@@ -32,7 +32,8 @@ Finishes the Multilogue
 func void zMul_Finish() {};
 ```
 > [!WARNING]
-> When adding choices to dialogue `zMul_Finish` have to be called before `Info_AddChoice`
+> When adding choices to dialogue `zMul_Finish` have to be called before `Info_AddChoice`   
+> When calling `AI_StopProcessInfos` there is no need to call `zMul_Finish`
 ---
 ### `zMul_Wait`
 Makes invited NPC's wait for `slf` and each other
@@ -49,7 +50,8 @@ Call it instead of `zMul_Finish` if you want to continue the dialog
 func void zMul_Continue() {};
 ```
 > [!WARNING]
-> Must be called before `Info_AddChoice`
+> Since `v0.1.10` this function is deprecated  
+> ~~Must be called before `Info_AddChoice`~~
 ---
 ### `zMul_AutoTurn`
 Enables/disables auto-turning of the NPCs   
