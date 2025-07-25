@@ -65,3 +65,9 @@ Executes the camera event (only in FULL mode)
 ```cpp
 func void zMulCam_Event() {};
 ```
+---
+### `zMulCam_Reset`
+Resets the camera to the default state instantly
+```cpp
+func void zMulCam_Reset() {};
+```
